@@ -1,0 +1,7 @@
+.env
+cookies.txt
+audio.mp3
+voice.ogg
+*.mp3
+*.ogg
+*.webm
